@@ -1,9 +1,9 @@
 import { collageImage, editorsChoiceImage, upcoming } from '../data/siteData';
 import { getExhibitionsByDate } from '../data/exhibitions';
 
-function SectionList({ title, items }) {
+function SectionList({ id, title, items }) {
   return (
-    <section className="surface-bg-15 space-y-3 rounded-2xl border border-[color:var(--ui-surface-border)] p-5">
+    <section id={id} className="surface-bg-15 space-y-3 rounded-2xl border border-[color:var(--ui-surface-border)] p-5 scroll-mt-6">
       <h2 className="text-2xl font-normal">{title}</h2>
       <ul className="list-inside list-disc space-y-2 text-[color:var(--ui-muted-text)]">
         {items.map((item) => {
@@ -31,11 +31,12 @@ export default function UpcomingPage() {
 
   return (
     <section className="space-y-6">
-      <SectionList title="Current and Upcoming Exhibitions" items={upcomingExhibitions} />
-      <SectionList title="Past Exhibitions" items={pastExhibitions} />
-      <SectionList title="Awards" items={upcoming.awards} />
+      <SectionList id="upcoming-exhibitions" title="Current and Upcoming Exhibitions" items={upcomingExhibitions} />
+      <SectionList id="past-exhibitions" title="Past Exhibitions" items={pastExhibitions} />
+      <SectionList id="presentations" title="Presentations" items={upcoming.presentations} />
+      <SectionList id="awards" title="Awards" items={upcoming.awards} />
 
-      <section className="surface-bg-15 space-y-3 rounded-2xl border border-[color:var(--ui-surface-border)] p-5">
+      <section id="press" className="surface-bg-15 space-y-3 rounded-2xl border border-[color:var(--ui-surface-border)] p-5 scroll-mt-6">
         <h2 className="text-2xl font-normal">Press</h2>
         <ul className="space-y-2 text-[color:var(--ui-press-link)]">
           {upcoming.press.map((item) => (

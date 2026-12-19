@@ -1,5 +1,9 @@
 // NOTE: Use last day of exhibition in date field so that sorting and filtering by date works correctly.
 export const exhibitionEvents = [
+  { label: ' Pancakes & Booze - January 2027', date: '2027-01-22' },
+  { label: ' RI Anime Con - June 2027', date: '2027-06-13' },
+  { label: ' RI Comicon - November 2027', date: '2027-11-05' },
+  { label: 'Mausoleum Sessions - October 18, 2026', date: '2026-10-18' },
   { label: 'Juicy Market PVD @ Sakonnet Vineyard Holiday Markets - November 14, 2026', date: '2026-11-14' },
   { label: 'Juicy Market PVD @ Sakonnet Vineyard Holiday Markets - December 5, 2026', date: '2026-12-05' },
   { label: 'Juicy Market PVD @ Newport Vineyard Vines & Finds - December 13, 2026', date: '2026-12-13' },

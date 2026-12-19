@@ -3,11 +3,13 @@ import { logo, socialLinks } from '../data/siteData';
 import { useTheme } from '../context/ThemeContext';
 import DrawingsNav from './DrawingsNav';
 import Nav from './Nav';
+import UpcomingNav from './UpcomingNav';
 
 export default function Layout() {
   const location = useLocation();
   const { isDark, toggleTheme } = useTheme();
   const showDrawingNav = location.pathname.startsWith('/drawings');
+  const showUpcomingNav = location.pathname.startsWith('/upcoming');
 
   return (
     <div className="mx-auto flex min-h-screen w-full max-w-7xl flex-col px-4 py-6 sm:px-8">
@@ -34,6 +36,7 @@ export default function Layout() {
           <img src={logo} alt="Elliot Langston" width={191} height={160} className="h-[160px] w-[191px] object-contain" />
           <Nav />
           {showDrawingNav && <DrawingsNav />}
+          {showUpcomingNav && <UpcomingNav />}
         </div>
       </header>
 
@@ -60,6 +63,13 @@ export default function Layout() {
             className="text-base text-[color:var(--ui-link)] hover:text-[color:var(--ui-link-hover)]"
           >
             kaiju@kaijualotl.com
+          </a>
+          <a
+            href="/Elliot-Langston-Portfolio.pdf"
+            download
+            className="text-base text-[color:var(--ui-link)] hover:text-[color:var(--ui-link-hover)]"
+          >
+            Download Portfolio
           </a>
         </div>
       </footer>

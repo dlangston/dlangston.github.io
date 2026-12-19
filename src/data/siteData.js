@@ -8,14 +8,18 @@ import tikTokIcon from '../../images/icons/tikTok.svg';
 import emailIcon from '../../images/icons/email.svg';
 
 export const upcoming = {
+  presentations: [
+    'Maker Faire Bay Area 2026 - Crafting Kaijus: The Art of Imagination and Animation',
+  ],
   awards: [
+    'People’s Choice Award - The Big E!  Making Waves Exhibition 2026',
     'Editors Choice Award San Francisco Maker Fair - 2025',
     'City of Pawtucket Art Grant 2025 for Kaiju Alotl Midnight Zone interactive experience - 2025',
   ],
   press: [
     {
       label: 'Motif Magazine - Attack of the Pipe Cleaner Creatures! - 2025',
-      href: 'https://motifri.com/?s=elliot+Langston',
+      href: '/press/motif-magazine-pipe-cleaner-creatures-2025.png',
     },
   ],
 };
